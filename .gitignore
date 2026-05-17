@@ -1,0 +1,17 @@
+# =========================
+# 🔥 MACHINE LEARNING MODELS (IMPORTANT)
+# =========================
+
+trained_qa_model/
+model_output/
+checkpoints/
+checkpoint-*/
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.onnx
+
+# Hugging Face caches
+.cache/
+huggingface/
